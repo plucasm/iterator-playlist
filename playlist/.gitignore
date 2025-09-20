@@ -1,0 +1,5 @@
+# Ignora a pasta de testes inteira
+/src/test/
+
+# Ignora a pasta de recursos inteira
+/src/main/resources/
